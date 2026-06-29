@@ -1,0 +1,29 @@
+﻿body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    align-items: center;
+    margin: 0;
+    background-color: white;
+}
+
+.container {
+    align-items: center;
+    width: 100%;
+    max-width: 850px;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+
+fieldset {
+    border: blueviolet 2px solid;
+    background-color: whitesmoke;
+    text-align: center;
+}
+
+legend {
+    color: white;
+    background: blueviolet;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+}
